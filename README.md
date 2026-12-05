@@ -1,2 +1,2 @@
 # paulo-afonso
-3D hydroelectric plant simulator on the São Francisco river
+SDDP planner for the São Francisco hydro cascade, from Sobradinho to Xingó
